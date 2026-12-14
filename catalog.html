@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог оборудования — РЕНТАЛ.ФОТО</title>
+  <meta name="description" content="Каталог аренды фото- и видеотехники: камеры, объективы, свет, звук, стабилизация, питание. Фильтры по бренду, байонету и свободным датам.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="catalog-head">
+      <div class="eyebrow">40 позиций · проверены перед выдачей</div>
+      <h1>Каталог оборудования</h1>
+      <p>Фильтруйте по категории, бренду и байонету. Цены указаны за одну смену — сутки аренды. Даты в шапке сразу влияют на доступность.</p>
+    </div>
+
+    <div class="catalog-layout">
+      <aside class="filters" id="filters"></aside>
+      <div class="catalog-results">
+        <div class="sortbar">
+          <div class="result-count" id="resultCount"></div>
+          <select id="sortSelect" aria-label="Сортировка">
+            <option value="popular">По популярности</option>
+            <option value="price-asc">Цена: по возрастанию</option>
+            <option value="price-desc">Цена: по убыванию</option>
+          </select>
+        </div>
+        <div class="active-filters" id="activeFilters"></div>
+        <div class="pgrid" id="catalogGrid"></div>
+      </div>
+    </div>
+  </main>
+
+  <div class="compare-bar" id="compareBar"></div>
+  <div class="drawer-overlay" id="compareOverlay"></div>
+  <aside class="drawer" id="compareDrawer" aria-label="Сравнение техники"></aside>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/catalog.js"></script>
+</body>
+</html>

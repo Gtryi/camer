@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Смета и оформление брони — РЕНТАЛ.ФОТО</title>
+  <meta name="description" content="Расчёт сметы аренды с прогрессивными скидками, защитой от повреждений и доставкой. Экспорт сметы в PDF и оформление брони.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <div class="checkout-head">
+      <div class="eyebrow">Бронь без звонка менеджеру</div>
+      <h1>Смета и оформление</h1>
+      <p class="section-sub">Проверьте даты и состав комплекта. Скидка считается автоматически, а смету можно сразу отправить продюсеру.</p>
+    </div>
+
+    <div id="checkoutMain">
+      <div class="checkout-layout">
+        <div class="checkout-col">
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <span class="step-label">01 · Даты</span>
+                <h2>Срок аренды</h2>
+              </div>
+            </div>
+            <div class="panel-body" id="datesPanel"></div>
+          </section>
+
+          <section class="panel" id="cartPanel"></section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <span class="step-label">03 · Опции</span>
+                <h2>Защита и получение</h2>
+              </div>
+            </div>
+            <div class="panel-body" id="optionsPanel"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <div>
+                <span class="step-label">04 · Контакты</span>
+                <h2>Подтверждение брони</h2>
+              </div>
+            </div>
+            <div class="panel-body">
+              <form id="bookForm" class="form-grid" novalidate>
+                <div class="field">
+                  <label for="fio">Имя и фамилия</label>
+                  <input type="text" id="fio" name="fio" placeholder="Анна Смирнова" autocomplete="name" required>
+                </div>
+                <div class="field">
+                  <label for="phone">Телефон</label>
+                  <input type="tel" id="phone" name="phone" class="mono" placeholder="+7 (___) ___-__-__" inputmode="tel" required>
+                </div>
+                <div class="field">
+                  <label for="messengerType">Мессенджер</label>
+                  <select id="messengerType" name="messengerType">
+                    <option value="Telegram">Telegram</option>
+                    <option value="WhatsApp">WhatsApp</option>
+                    <option value="Звонок">Только звонок</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="messengerValue">Ник или номер для связи</label>
+                  <input type="text" id="messengerValue" name="messengerValue" placeholder="@anna" autocomplete="off">
+                </div>
+
+                <div class="full">
+                  <label style="font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);font-weight:600">Вариант верификации</label>
+                  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px" id="verificationCards">
+                    <label class="radio-card selected">
+                      <input type="radio" name="verification" value="online" checked>
+                      <span><b>Онлайн-анкета, без залога</b><span>Проверка за 5 минут, залог 0 ₽</span></span>
+                    </label>
+                    <label class="radio-card">
+                      <input type="radio" name="verification" value="deposit">
+                      <span><b>Залог при получении</b><span>Оплата в шоуруме картой или наличными</span></span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="field full">
+                  <label for="comment">Комментарий к заказу</label>
+                  <textarea id="comment" name="comment" placeholder="Например: нужен курьер к 8:00 на площадку, добавьте переходник Sony E → PL"></textarea>
+                </div>
+
+                <p class="form-note">Нажимая «Подтвердить бронь», вы соглашаетесь с правилами аренды и обработкой персональных данных. Менеджер не позвонит без необходимости — вся информация придёт в мессенджер.</p>
+                <button type="submit" class="btn btn-primary btn-lg btn-block form-submit">Подтвердить бронь</button>
+              </form>
+            </div>
+          </section>
+        </div>
+
+        <aside class="checkout-summary">
+          <div class="cs-head"><h3>Ваша смета</h3><span id="csShifts">1 смена</span></div>
+          <div class="cs-body">
+            <div id="summaryBody"></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/checkout.js"></script>
+</body>
+</html>

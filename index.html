@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>РЕНТАЛ.ФОТО — аренда фото-, видео- и кинооборудования</title>
+  <meta name="description" content="Профессиональная аренда фото- и видеотехники: камеры, объективы, свет, звук. Выдача за 15 минут, без залога после онлайн-верификации, прогрессивные скидки от 2 суток.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main>
+    <!-- HERO -->
+    <div class="container">
+      <section class="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <div class="eyebrow">Рентал техники в Москве</div>
+            <h1>Профессиональный рентал с выдачей <em>за 15 минут</em></h1>
+            <p class="hero-lead">
+              Камеры, объективы, свет и звук для съёмок любого масштаба. Проверяем каждую единицу перед выдачей
+              и собираем комплект вместе с вами на сайте.
+            </p>
+            <ul class="hero-utp">
+              <li>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>
+                Работа без залога после быстрой онлайн-верификации
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>
+                Проверка каждой единицы перед выдачей: матрица, стабилизация, звук
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>
+                Прогрессивные скидки от 2 суток — до 25% за длинную смену
+              </li>
+            </ul>
+            <div class="hero-actions">
+              <a class="btn btn-primary btn-lg" href="catalog.html">Подобрать технику</a>
+              <a class="btn btn-ghost btn-lg" href="#sets">Готовые сеты</a>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-art" id="heroArt">
+              <span class="hero-spec">FX3 · 4K 120P · S-CINETONE</span>
+            </div>
+            <div class="hero-stats">
+              <div><b>40</b><span>позиций в каталоге</span></div>
+              <div><b>15 мин</b><span>на выдачу заказа</span></div>
+              <div><b>4.9</b><span>рейтинг операторов</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- СЦЕНАРИИ -->
+    <section class="section" id="scenarios">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Под задачу съёмки</div>
+            <h2>С чего начинается комплект</h2>
+            <p class="section-sub">Выберите сценарий — каталог откроется с нужной подборкой техники.</p>
+          </div>
+          <a class="btn btn-outline" href="catalog.html">Весь каталог</a>
+        </div>
+        <div class="scenario-grid" id="scenarioGrid"></div>
+      </div>
+    </section>
+
+    <!-- ПОПУЛЯРНОЕ -->
+    <section class="section-tight" id="popular">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Свободно на ваши даты</div>
+            <h2>Популярные камеры</h2>
+            <p class="section-sub">Чаще всего берут на репортаж, интервью и рекламные проекты.</p>
+          </div>
+          <a class="btn btn-outline" href="catalog.html?category=cameras">Все камеры</a>
+        </div>
+        <div class="pgrid" id="popularGrid"></div>
+      </div>
+    </section>
+
+    <!-- ГОТОВЫЕ СЕТЫ -->
+    <section class="section" id="sets">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">В один клик</div>
+            <h2>Готовые сеты под задачу</h2>
+            <p class="section-sub">Сбалансированные наборы: камера, оптика, свет и звук. Можно изменить любую позицию в конфигураторе.</p>
+          </div>
+        </div>
+        <div class="set-grid" id="setGrid"></div>
+      </div>
+    </section>
+
+    <!-- УСЛОВИЯ -->
+    <section class="section-tight" id="terms">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Прозрачные условия</div>
+            <h2>Залог без сюрпризов</h2>
+            <p class="section-sub">Сравните два варианта и выберите тот, что удобнее под ваш проект.</p>
+          </div>
+        </div>
+        <div class="terms">
+          <div class="terms-top">
+            <div class="segmented" id="termsSwitch">
+              <button type="button" data-mode="standard">Стандартный залог</button>
+              <button type="button" data-mode="verified" class="active accent">Без залога</button>
+            </div>
+            <div class="terms-badge" id="termsBadge">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg>
+              Верификация онлайн · 5 минут
+            </div>
+          </div>
+          <div class="terms-body">
+            <div class="terms-compare">
+              <div class="terms-list" id="termsList"></div>
+            </div>
+            <div class="terms-note" id="termsNote"></div>
+          </div>
+        </div>
+
+        <div class="steps" id="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h4>Выбор на сайте</h4>
+            <p>Собираете комплект в конфигураторе и видите цену и вес сразу, без звонков менеджеру.</p>
+            <div class="step-time">10–20 минут</div>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h4>Проверка за 5 минут</h4>
+            <p>Онлайн-анкета для работы без залога или оплата залога при получении — на выбор.</p>
+            <div class="step-time">5 минут</div>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h4>Получение</h4>
+            <p>Самовывоз из шоурума на Нижней Сыромятнической или курьер на площадку.</p>
+            <div class="step-time">15 минут в шоуруме</div>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <h4>Возврат</h4>
+            <p>Проверяем технику вместе с вами и закрываем заказ на месте. Залог возвращаем без задержек.</p>
+            <div class="step-time">по вашему графику</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОТЗЫВЫ -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">Отзывы</div>
+            <h2>Операторы и продакшн-команды</h2>
+            <p class="section-sub">Более 600 смен в месяц и 4.9 из 5 по внутренним опросам после возврата.</p>
+          </div>
+        </div>
+        <div class="reviews">
+          <article class="review">
+            <div class="review-stars">★★★★★</div>
+            <p>«Снимали двухдневный рекламный ролик. Заказали Komodo с PL-оптикой и свет — всё привезли на площадку к 8 утра, как договаривались. Смета в PDF ушла клиенту за минуту, вопросов по цене не было».</p>
+            <div class="review-author">
+              <span class="avatar">МК</span>
+              <div><b>Марина Ковалёва</b><span>Продюсер, студия «Северный свет»</span></div>
+            </div>
+          </article>
+          <article class="review">
+            <div class="review-stars">★★★★★</div>
+            <p>«Беру A7 IV с 24–70 почти каждую неделю. Нравится, что в конфигураторе сразу видно вес комплекта: на стедикам больше двух килограммов не поставишь. Выдача действительно занимает минут пятнадцать».</p>
+            <div class="review-author">
+              <span class="avatar">АГ</span>
+              <div><b>Артём Гущин</b><span>Свадебный видеограф</span></div>
+            </div>
+          </article>
+          <article class="review">
+            <div class="review-stars">★★★★☆</div>
+            <p>«Проверили онлайн и поехали без залога — это сильно экономит время перед сменой. Один раз не хватило аккумуляторов, добавили прямо в шоуруме и пересчитали смету».</p>
+            <div class="review-author">
+              <span class="avatar">ДС</span>
+              <div><b>Дмитрий Соколов</b><span>Оператор-постановщик</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карточка техники и конфигуратор — РЕНТАЛ.ФОТО</title>
+  <meta name="description" content="Характеристики техники, базовая комплектация и умный конфигуратор: соберите полный съёмочный комплект с мгновенным пересчётом цены и веса.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <main>
+    <div class="container product-head">
+      <nav class="breadcrumbs" id="crumbs" aria-label="Хлебные крошки"></nav>
+      <div class="product-layout">
+        <div id="gallery"></div>
+        <div class="product-info" id="productInfo"></div>
+      </div>
+    </div>
+
+    <section class="configurator" id="configurator">
+      <div class="container">
+        <div class="conf-head">
+          <div>
+            <div class="eyebrow">Умный конфигуратор</div>
+            <h2 id="confTitle">Добавить нужное к камере</h2>
+            <p class="section-sub" id="confSubtitle"></p>
+          </div>
+          <div class="presets" id="presets"></div>
+        </div>
+        <div class="conf-layout">
+          <div class="conf-main" id="confMain"></div>
+          <aside class="summary" id="summary"></aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/product.js"></script>
+</body>
+</html>
